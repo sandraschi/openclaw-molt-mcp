@@ -1,5 +1,10 @@
 # Security
 
+## Reporting a vulnerability
+
+Please report security problems **privately** via GitHub private vulnerability reporting: https://github.com/sandraschi/openclaw-molt-mcp/security/advisories/new (Security tab, then Report a vulnerability). Please do not open public issues for security problems.
+
+
 OpenClaw has major security risks (exposed credentials, prompt injection, malicious skills). **Run OpenClaw in a VM or container sandbox** when possible; bind the Gateway to loopback and use a reverse proxy (e.g. Traefik) for remote access with TLS and auth.
 
 Use the **clawd_security** MCP tool for audit, skill scanning, config validation, and hardening. Set `CLAWD_MOUNT_VBOX=1` to use virtualization-mcp for VM provisioning.
